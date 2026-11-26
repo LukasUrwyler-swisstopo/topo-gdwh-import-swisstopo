@@ -5,7 +5,7 @@
 >
 > **https://github.com/swisstopo/topo-gdwh-import**
 >
-> Das Repository ist privat. Zugriff haben Mitglieder der swisstopo GitHub-Organisation.
+> Das Repository ist Privat. Zugriff haben Mitglieder der swisstopo GitHub-Organisation.
 
 ## Worum es geht
 
